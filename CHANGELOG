@@ -1,4 +1,8 @@
 
+Release 0.40.0-bugsnag9
+
+- Upgrade go.opentelemetry.io/otel/trace to v1.47.0
+
 Release 0.40.0-bugsnag8
 
 - Upgrade github.com/klauspost/compress to v1.18.7
