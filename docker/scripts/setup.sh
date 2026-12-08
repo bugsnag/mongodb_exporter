@@ -76,10 +76,8 @@ EOF
 case $1 in
     cnf_servers)
         cnf_servers
-        shift
         ;;
     *)
         general_servers
-        shift
         ;;
 esac
